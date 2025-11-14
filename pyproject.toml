@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tes"
+version = "0.1.0"
+description = "Third Eye Shield (TES) prototype for elderly monitoring on Raspberry Pi"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Proprietary" }
+authors = [
+    { name = "Third Eye Shield Team", email = "devnull@example.com" }
+]
+keywords = ["raspberry-pi", "realsense", "elderly-care", "fall-detection", "emotion-recognition"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Operating System :: POSIX :: Linux",
+    "Intended Audience :: Healthcare Industry",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence"
+]
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python>=4.8",
+    "httpx>=0.25",
+    "pydantic>=2.6",
+    "python-dotenv>=1.0",
+    "pyttsx3>=2.90",
+    "rich>=13.7",
+    "sounddevice>=0.4"
+]
+
+[project.optional-dependencies]
+realsense = ["pyrealsense2>=2.55"]
+mediapipe = ["mediapipe>=0.10"]
+yolo = ["ultralytics>=8.0.196"]
+tflite = ["tflite-runtime>=2.14"]
+emotion = ["deepface>=0.0.79", "fer>=22.4"]
+coral = ["pycoral>=2.0", "tflite-runtime>=2.14"]
+dev = ["pytest>=7.4", "pytest-asyncio>=0.21", "pytest-mock>=3.12"]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra -q"
+testpaths = ["tests"]
+pythonpath = ["src"]

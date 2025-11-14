@@ -1,0 +1,17 @@
+2025-11-13 16:16:43,054 [INFO] ============================================================
+2025-11-13 16:16:43,054 [INFO] SIMPLE TES MONITOR
+2025-11-13 16:16:43,054 [INFO] - Emotions: happy, distress, neutral
+2025-11-13 16:16:43,055 [INFO] - Actions: fall detection + emergencies
+2025-11-13 16:16:43,055 [INFO] - API call on emergency
+2025-11-13 16:16:43,055 [INFO] ============================================================
+2025-11-13 16:16:43,055 [INFO] Initializing DeepFace emotion detector...
+2025-11-13 16:16:43,773 [INFO] \u2713 DeepFace ready
+2025-11-13 16:16:43,773 [INFO] \u2713 Motion detector ready
+2025-11-13 16:16:43,842 [INFO] \u2713 Camera 2 opened: 640x480@30fps
+2025-11-13 16:16:44,106 [INFO] \u2713 Display ready on :0
+2025-11-13 16:16:44,106 [INFO] Press 'q' to quit
+2025-11-13 16:16:44,106 [INFO] 
+2025-11-13 16:16:46,716 [WARNING] \U0001f6a8 EMERGENCY DETECTED: emotion=neutral, action=fall, confidence=1.00
+2025-11-13 16:16:46,716 [INFO] \u2192 API call would happen here (not implemented yet)
+2025-11-13 16:17:14,042 [WARNING] \U0001f6a8 EMERGENCY DETECTED: emotion=neutral, action=fall, confidence=0.70
+2025-11-13 16:17:14,042 [INFO] \u2192 API call would happen here (not implemented yet)
